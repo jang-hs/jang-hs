@@ -25,5 +25,5 @@ Platform / MLOps Engineer at [PYLER](https://pyler.tech) · Seoul, Korea
 #### ✍️ Latest TIL
 
 <!-- TIL:START -->
-- [Celery 워커가 태스크 하나 못 받고 죽을 때 - prefork와 OTel gRPC exporter](https://jang-hs.github.io/TIL/backend/260910-celery-prefork-otel-grpc-fork.html) <sub>2026-09-10</sub>
+- [ClickHouse Distributed INSERT가 머지를 폭증시킬 때 - 비동기 전송 큐와 batch 옵션의 함정](https://jang-hs.github.io/TIL/data-engineer/261002-clickhouse-distributed-background-insert.html) <sub>2026-10-02</sub>
 <!-- TIL:END -->
