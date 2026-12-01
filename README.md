@@ -25,5 +25,5 @@ Platform / MLOps Engineer at [PYLER](https://pyler.tech) · Seoul, Korea
 #### ✍️ Latest TIL
 
 <!-- TIL:START -->
-- [ClickHouse Distributed INSERT가 머지를 폭증시킬 때 - 비동기 전송 큐와 batch 옵션의 함정](https://jang-hs.github.io/TIL/data-engineer/261002-clickhouse-distributed-background-insert.html) <sub>2026-10-02</sub>
+- [PostgreSQL 논리 복제 컷오버 - 복제가 옮겨 주지 않는 것과 전환 시점의 판정 기준](https://jang-hs.github.io/TIL/backend/261119-postgres-logical-replication-cutover.html) <sub>2026-11-19</sub>
 <!-- TIL:END -->
