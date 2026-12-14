@@ -1,6 +1,6 @@
 ### Hi, I'm Jade 👋
 
-Platform / MLOps Engineer at [PYLER](https://pyler.tech) · Seoul, Korea
+Platform / MLOps Engineer · Seoul, Korea
 
 - ☸️ Running GPU & ML workloads on Kubernetes — Ray/KubeRay, Kueue
 - 🔭 Observability with OpenTelemetry & SigNoz, infra as code with Terraform
