@@ -19,7 +19,7 @@ Platform / MLOps Engineer at [PYLER](https://pyler.tech) · Seoul, Korea
 - ✅ [python/cpython#158484](https://github.com/python/cpython/pull/158484) — gh-151943: Fix Sphinx reference warnings in `Doc/library/xmlrpc.client.rst`
 - ✅ [feast-dev/feast#6769](https://github.com/feast-dev/feast/pull/6769) — fix: Keep HybridOnlineStore routing_tag across FeatureViews
 - 🟡 [python/cpython#163326](https://github.com/python/cpython/pull/163326) — gh-151950: Fix Sphinx reference warnings in `Doc/library/multiprocessing.rst`
-- 🟡 [devpi/devpi#1141](https://github.com/devpi/devpi/pull/1141) — Fix #865: use credentials from ~/.netrc for mirrors without credentials in mirror_url
+- 🟡 [argoproj/notifications-engine#479](https://github.com/argoproj/notifications-engine/pull/479) — fix(github): use the derived API base URL for app token requests
 <!-- OSS:END -->
 
 #### ✍️ Latest TIL
