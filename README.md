@@ -18,8 +18,8 @@ Platform / MLOps Engineer · Seoul, Korea
 <!-- OSS:START -->
 - ✅ [python/cpython#158484](https://github.com/python/cpython/pull/158484) — gh-151943: Fix Sphinx reference warnings in `Doc/library/xmlrpc.client.rst`
 - ✅ [feast-dev/feast#6769](https://github.com/feast-dev/feast/pull/6769) — fix: Keep HybridOnlineStore routing_tag across FeatureViews
+- 🟡 [tmux/tmux#6022](https://github.com/tmux/tmux/pull/6022) — Add a , prefix to pick the best of several windows with the same name
 - 🟡 [python/cpython#163326](https://github.com/python/cpython/pull/163326) — gh-151950: Fix Sphinx reference warnings in `Doc/library/multiprocessing.rst`
-- 🟡 [argoproj/notifications-engine#479](https://github.com/argoproj/notifications-engine/pull/479) — fix(github): use the derived API base URL for app token requests
 <!-- OSS:END -->
 
 #### ✍️ Latest TIL
